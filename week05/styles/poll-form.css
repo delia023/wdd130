@@ -1,0 +1,134 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: royalblue;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    font-size: 2rem;
+}
+
+/* Form */
+form {
+    max-width: fit-content;
+    max-height: fit-content;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    display: grid;
+    gap: 20px;
+
+}
+
+/* Fieldset */
+fieldset {
+    display: grid;
+    gap: 15px;
+    border: 1px solid #ccc;
+
+}
+
+/* Legend */
+legend {
+    padding: 0 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: royalblue;
+}
+
+/* Form Elements */
+label,
+input,
+button,
+select,
+textarea {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Labels */
+label {
+    text-align: center;
+    padding-right: 10px;
+    color: #555;
+
+}
+
+/* Inputs, Select and Textarea */
+input,
+select,
+textarea {
+    padding: 10px;
+    font-size: 1rem;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    vertical-align: bottom;
+
+}
+
+/* Button */
+button {
+    background-color: royalblue;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+button:focus-visible {
+    outline: 3px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 5px;
+    background-color: royalblue;
+    color: white;
+}
+
+/* Form Item */
+.form-item {
+    display: grid;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Wide Labels */
+.label-wide {
+    grid-template-columns: 3fr 1fr;
+    margin-bottom: 10px;
+}
+
+/* Narrow Labels */
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
